@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Biography</title>
+    <link href="../../css/style.css" rel="stylesheet"/>
+    <link href="../../css/burger.css" rel="stylesheet"/>
+    <link href="../../css/carousel.css" rel="stylesheet"/>
+</head>
+<body>
+<header>
+    <nav class="navbar">
+        <a class="logo" href="biographie.html">Portfolio</a>
+
+        <button aria-expanded="false" aria-label="Open menu" class="burger">
+            <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav-links">
+            <li><a class="active" href="biographie.html">Home</a></li>
+            <li><a href="projet.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div aria-label="Language" class="lang-switch" role="group">
+            <a href="../fr/biographie.html" lang="fr">FR</a>
+            <span aria-hidden="true">/</span>
+            <a aria-current="true" class="active" href="../en/biographie.html" lang="en">EN</a>
+        </div>
+    </nav>
+</header>
+
+<section class="intro">
+    <h1 class="nom">Pons Manuel</h1>
+</section>
+
+<main>
+    <div class="carte">
+        <h2>Biography</h2>
+        <p>My name is Manuel, I’m 20 years old and I’m currently a second-year student on the BUT Informatique program (a Bachelor of Technology in Computer Science) in Sète. I have been interested in computing for a long time, but it was only recently that I decided to make it my career.</p>
+        <p>I’m curious and passionate about science in all its forms, with a particular interest in medical sciences and physics. I also enjoy swimming, reading and taking part in outdoor activities.</p>
+        <p>In 2022, I passed my baccalauréat (the French high-school diploma) with a specialization in mathematics, physics-chemistry and life and earth sciences (SVT). I then joined an integrated preparatory class at Polytech Marseille. However, the teaching style did not suit me, so I decided to change direction and move to the BUT Informatique. That year of preparatory classes strengthened my scientific knowledge and my mathematical rigor.</p>
+        <p>During my BUT, I discovered the Java language, which taught me object-oriented programming and recursive algorithms. I also applied programming principles, such as the SOLID principles, to improve the quality of my code. At the same time, I worked with MySQL databases. Since my course focuses on web development, I studied HTML, CSS and PHP, which allowed me to complete many projects that you can browse on my website.</p>
+        <p>In the future, I plan to join an engineering school to continue my studies in computer science. I would like to move into the e-health field, helping hospital staff with their administrative tasks or with the use of medical equipment.</p>
+
+        <div aria-label="My projects" aria-roledescription="carousel" class="carousel">
+            <div class="carousel-track">
+                <figure class="slide">
+                    <a href="projet/24HINFOLYON.html" class="slide-lien">
+                        <img alt="Screenshot of project 1: 24H de l’info Lyon" src="../../recource/image/24HINFO.jpg">
+                        <figcaption>Project 1: 24H de l’info Lyon</figcaption>
+                    </a>
+                </figure>
+                <figure class="slide">
+                    <a href="projet/DevAppSAE3.html" class="slide-lien">
+                        <img alt="Screenshot of project 2: SAE3 PHP application" src="../../recource/image/SAE3_1.png">
+                        <figcaption>Project 2: SAE3 PHP application</figcaption>
+                    </a>
+                </figure>
+                <figure class="slide">
+                    <a href="projet/TrainsIHM.html" class="slide-lien">
+                        <img alt="Screenshot of project 3: Java application" src="../../recource/image/trains.png">
+                        <figcaption>Project 3: Java application</figcaption>
+                    </a>
+                </figure>
+                <figure class="slide">
+                    <a href="projet/VoyageTemporel.html" class="slide-lien">
+                        <img alt="Screenshot of project 4: My first website" src="../../recource/image/voyageTampo.png">
+                        <figcaption>Project 4: My first website</figcaption>
+                    </a>
+                </figure>
+            </div>
+
+            <button aria-label="Previous image" class="carousel-btn prev">&#10094;</button>
+            <button aria-label="Next image" class="carousel-btn next">&#10095;</button>
+
+            <div class="carousel-dots"></div>
+        </div>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="footer-contenu">
+
+        <div class="footer-bloc">
+            <strong>Pons Manuel</strong>
+            <span>Engineering school student<br>Polytech Montpellier</span>
+        </div>
+
+        <nav aria-label="Footer links" class="footer-bloc">
+            <a href="biographie.html">Home</a>
+            <a href="projet.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="footer-bloc">
+            <a href="https://github.com/PManuel15" rel="noopener" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/manuel-pons1" rel="noopener" target="_blank">LinkedIn</a>
+            <a href="mailto:manuel.pons@etu.umontpellier.fr">Email</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bas">
+        <p>© 2026 Pons Manuel. All rights reserved.</p>
+        <p>Personal non-commercial website, hosted by GitHub Pages (GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA).</p>
+        <a href="#">Back to top ↑</a>
+    </div>
+</footer>
+</body>
+<script src="../../js/burger.js"></script>
+<script src="../../js/carousel.js"></script>
+</html>

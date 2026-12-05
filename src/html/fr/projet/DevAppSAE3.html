@@ -1,50 +1,54 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8"/>
     <title>SAE3</title>
-    <link href="../../css/style.css" rel="stylesheet"/>
+    <link href="../../../css/style.css" rel="stylesheet"/>
+    <link href="../../../css/burger.css" rel = "stylesheet"/>
+    <link href="../../../css/carousel.css" rel = "stylesheet"/>
 </head>
-<header class="bg-orange-700 text-white">
-    <div class="flex justify-center flex-wrap">
-        <a href="../biographie.html"><h1
-                class="m-4 rounded-lg border border-orange-500 bg-orange-600 px-4 py-1 hover:border-orange-100 hover:bg-orange-500">
-            Biographie </h1></a>
-        <a href="../../recource/Pons-CV.pdf" target="_blank"><h1
-                class="m-4 rounded-lg border border-orange-500 bg-orange-600 px-4 py-1 hover:border-orange-100 hover:bg-orange-500">
-            CV </h1></a>
-        <a href="../projet.html"><h1
-                class="m-4 rounded-lg border border-orange-500 bg-orange-600 px-4 py-1 hover:border-orange-100 hover:bg-orange-500">
-            Projets </h1></a>
-        <a href="https://www.linkedin.com/in/manuel-pons-1572aa2aa/" target="_blank"><h1
-                class="m-4 rounded-lg border border-orange-500 bg-orange-600 px-4 py-1 hover:border-orange-100 hover:bg-orange-500">
-            LinkedIn </h1></a>
-        <a href="https://github.com/PManuel15" target="_blank"><h1
-                class="m-4 rounded-lg border border-orange-500 bg-orange-600 px-4 py-1 hover:border-orange-100 hover:bg-orange-500">
-            Github </h1></a>
-    </div>
+<body>
+<header>
+    <nav class="navbar">
+        <a href="../biographie.html" class="logo">Portfolio</a>
+
+        <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav-links">
+            <li><a href="../../fr/biographie.html">Accueil</a></li>
+            <li><a href="../../fr/projet.html" class="active">Projets</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+        </ul>
+
+        <div class="lang-switch" role="group" aria-label="Langue">
+            <a href="../../fr/projet/DevAppSAE3.html" class="active" aria-current="true" lang="fr">FR</a>
+            <span aria-hidden="true">/</span>
+            <a href="../../en/projet/DevAppSAE3.html" lang="en">EN</a>
+        </div>
+    </nav>
 </header>
-<body class="bg-orange-100">
-<main class="flex justify-center bg-orange-100">
-    <div class="m-28 flex max-h-6 w-fit max-w-3xl flex-wrap justify-center text-justify">
-        <div class="m-10 flex flex-col justify-between gap-10 rounded-lg border border-orange-600 bg-orange-200 p-4 shadow-md shadow-orange-400">
-            <div class="flex flex-col gap-5">
-                <h1 class="text-2xl font-bold">Outil d’assistance à la poursuite et à la direction d’études</h1>
+
+<main class="page">
+    <section class="carte carte-detail">
+            <section>
+                <h1>Outil d’assistance à la poursuite et à la direction d’études</h1>
                 <p>Dans le cadre de mon troisième semestre de BUT Informatique, j'ai participé à un projet d’envergure
                     visant à concevoir et développer une application web dédiée à la gestion et à l’orientation des
                     étudiants dans leurs parcours académiques. Ce projet, réalisé en groupe dans le cadre d’une SAÉ
                     (Situation d’Apprentissage et d’Évaluation), avait pour objectif de répondre à des besoins concrets
                     exprimés par des responsables pédagogiques.</p>
-            </div>
-            <div class="flex flex-col gap-5">
-                <h2 class="text-xl font-bold">Présentation du projet</h2>
-                <ul class="flex list-disc flex-col gap-2 p-4">
+            </section>
+            <section>
+                <h2>Présentation du projet</h2>
+                <ul>
                     <li>L’application développée sert à automatiser et faciliter la gestion des avis de poursuite
                         d’études pour les étudiants de BUT.
                     </li>
                     <li>
                         Elle offre un outil performant et ergonomique aux responsables pédagogiques pour :
-                        <ul class="flex list-disc flex-col gap-2 p-4">
+                        <ul>
                             <li>Importer et analyser les résultats académiques.</li>
                             <li>Calculer des moyennes pondérées et observer les courbes de progression.</li>
                             <li>Générer des recommandations automatisées en fonction des résultats obtenus.</li>
@@ -55,23 +59,23 @@
                         conformité au RGPD et l'accessibilité.
                     </li>
                 </ul>
-            </div>
-            <div class="flex flex-col gap-5">
-                <h2 class="text-xl font-bold">Objectifs du projet</h2>
+            </section>
+            <section>
+                <h2>Objectifs du projet</h2>
                 <p>L’objectif principal était de développer une application web complète et communicante en utilisant
                     les technologies apprises (PHP, MySQL, HTML/CSS) et en intégrant des données provenant d’un outil
                     existant, Scodoc. En parallèle, le projet nécessitait de travailler en équipe selon une démarche
                     agile, incluant des sprints et des livraisons incrémentales. Enfin, il était essentiel de gérer le
                     projet de manière professionnelle, en produisant les livrables nécessaires, tels que les backlogs,
                     les rapports techniques, et en versionnant le code sur Git.</p>
-            </div>
-            <div class="flex flex-col gap-5">
-                <h2 class="text-xl font-bold">Réalisation</h2>
+            </section>
+            <section>
+                <h2>Réalisation</h2>
                 <p>Le projet a débuté par une phase d’analyse et de conception, avec une étude approfondie des besoins
                     exprimés par les utilisateurs finaux. Nous avons ensuite produit des diagrammes UML, dont les cas
                     d’utilisation et le schéma relationnel de la base de données.</p>
                 <p>Le développement a inclus :</p>
-                <ul class="flex list-disc flex-col gap-2 p-4">
+                <ul>
                     <li>La création d’interfaces utilisateur ergonomiques.</li>
                     <li>La programmation des fonctionnalités principales (importation de fichiers CSV anonymisés, calcul
                         automatique des moyennes pondérées, sécurisation des accès).
@@ -80,10 +84,10 @@
                 </ul>
                 <p>Le tout a été organisé en sprints, avec des jalons pour valider chaque étape auprès du client
                     final.</p>
-            </div>
-            <div class="flex flex-col gap-5">
-                <h2 class="text-xl font-bold">Compétences développées</h2>
-                <ul class="flex list-disc flex-col gap-2 p-4">
+            </section>
+            <section>
+                <h2>Compétences développées</h2>
+                <ul>
                     <li>Techniques : Développement web (PHP, MySQL, HTML/CSS), gestion de bases de données, intégration
                         de données externes.
                     </li>
@@ -93,19 +97,49 @@
                     <li>Collaboration : Communication en équipe, gestion des rôles, interaction avec un client final.
                     </li>
                 </ul>
-            </div>
-            <div class="flex flex-col gap-5">
-                <h2 class="text-xl font-bold">Conclusion</h2>
+            </section>
+            <section>
+                <h2>Conclusion</h2>
                 <p>Ce projet m’a permis de mobiliser et d’approfondir mes compétences techniques et collaboratives tout
                     en contribuant à une application concrète et utile. Il illustre ma capacité à mener un projet
                     informatique de bout en bout, en combinant rigueur, créativité, et esprit d’équipe.</p>
                 <h2 class="text-center text-xl font-bold">Images De L'Aplication :</h2>
-                <img src="../../recource/image/img_1.png"/>
-                <img src="../../recource/image/img_2.png"/>
-                <img src="../../recource/image/img_3.png"/>
-            </div>
-        </div>
-    </div>
+                <img src="../../../recource/image/SAE3_1.png"/>
+                <img src="../../../recource/image/SAE3_2.png"/>
+                <img src="../../../recource/image/SAE3_3.png"/>
+            </section>
+    </section>
 </main>
+
+<footer class="footer">
+    <div class="footer-contenu">
+
+        <div class="footer-bloc">
+            <strong>Pons Manuel</strong>
+            <span>Étudiant en École d'Ingénieur<br>Polytech Montpellier</span>
+        </div>
+
+        <nav aria-label="Liens du pied de page" class="footer-bloc">
+            <a href="../biographie.html">Accueil</a>
+            <a href="../projet.html">Projets</a>
+            <a href="../contact.html">Contact</a>
+        </nav>
+
+        <div class="footer-bloc">
+            <a href="https://github.com/PManuel15" rel="noopener" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/manuel-pons1" rel="noopener" target="_blank">LinkedIn</a>
+            <a href="mailto:manuel.pons@etu.umontpellier.fr">Email</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bas">
+        <p>© 2026 Pons Manuel. Tous droits réservés.</p>
+        <p>Site personnel à but non commercial, hébergé par GitHub Pages (GitHub Inc., 88 Colin P. Kelly Jr. Street, San
+            Francisco, CA 94107, USA).</p>
+        <a href="#">Retour en haut ↑</a>
+    </div>
+</footer>
 </body>
+<script src="../../../js/burger.js"></script>
 </html>

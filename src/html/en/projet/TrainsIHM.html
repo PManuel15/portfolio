@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Trains Game</title>
+    <link href="../../../css/style.css" rel="stylesheet"/>
+    <link href="../../../css/burger.css" rel="stylesheet"/>
+    <link href="../../../css/carousel.css" rel="stylesheet"/>
+</head>
+<body>
+<header>
+    <nav class="navbar">
+        <a class="logo" href="../biographie.html">Portfolio</a>
+
+        <button aria-expanded="false" aria-label="Open menu" class="burger">
+            <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav-links">
+            <li><a href="../../en/biographie.html">Home</a></li>
+            <li><a class="active" href="../../en/projet.html">Projects</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+        </ul>
+
+        <div aria-label="Language" class="lang-switch" role="group">
+            <a href="../../fr/projet/TrainsIHM.html" lang="fr">FR</a>
+            <span aria-hidden="true">/</span>
+            <a aria-current="true" class="active" href="../../en/projet/TrainsIHM.html" lang="en">EN</a>
+        </div>
+    </nav>
+</header>
+
+<main class="page">
+    <section class="carte carte-detail">
+        <section>
+            <h1>Trains Project – Developing a Board Game in Java</h1>
+            <p>As part of my BUT Informatique studies, I had the opportunity to work on the development of a board game inspired by the Japanese game Trains. The project was an excellent opportunity to apply several technical skills, from object-oriented programming to graph algorithms, including graphical user interface development and unit testing. This work was completed over 3 months as a pair.</p>
+            <h2>Game overview</h2>
+            <p>In Trains, players build a railway network on a board representing a region around Tokyo or Osaka. On their turn, players must play cards that let them not only buy new cards to improve their deck, but also place rails and cities on the board to extend their network. The goal is to connect cities while making the best use of the available resources.</p>
+        </section>
+        <section>
+            <h2>Development phases</h2>
+
+            <h3 class="text-lg font-bold">Phase 1: Developing the game mechanics</h3>
+            <p>First, I developed the game mechanics in Java, handling the cards, the players and the main rules of the game. This allowed me to work on object modeling, implementing business logic and managing interactions between the different entities in the game. At the same time, I also implemented a draw system and card management, making it possible to simulate all of a player’s actions during their turn.</p>
+            <img src="../../../recource/image/DiagrammeDeClasses.png"/>
+            <h3 class="text-lg font-bold">Phase 2: Graph algorithms</h3>
+            <p>In the second phase, the focus was on graph algorithms. Since the game is based on the idea of a railway network, I integrated algorithms to determine the connections between cities according to the rails that had been placed. This allowed me to deepen my knowledge of data structures and algorithms, in particular by using graph search algorithms to determine whether a player can reach a given city with their network.</p>
+
+            <h3 class="text-lg font-bold">Phase 3: Graphical interface</h3>
+            <p>Finally, the last phase of the project was implementing a graphical interface in JavaFX. This step allowed me to make the game interactive and visually appealing, offering an interface where players can watch their railway network grow in real time. The challenge here was integrating this interface with the game logic while keeping the interaction smooth. Handling events, updating visual elements and displaying player actions were the main technical aspects of this phase.</p>
+            <img src="../../../recource/image/trains.png"/>
+        </section>
+        <section>
+            <h2>Code quality</h2>
+            <p>Throughout the project, I paid particular attention to code quality. To make sure the game worked properly, I wrote a series of unit tests that check the basic features and the special cases of the game. These tests helped guarantee that the project works correctly, and also improved the reliability of the code as the development phases progressed. Using unit tests also made debugging easier and helped me optimize the structure of the code by following good development practices.</p>
+        </section>
+        <section>
+            <h2>Skills applied</h2>
+            <ul class="flex list-disc flex-col gap-2 p-4">
+                <li>Object-oriented programming (OOP): I designed and structured the game using OOP principles, creating classes for the main entities of the game such as cards, players and the board. This allowed me to manage the complexity of the project while keeping the code readable and modular.
+                </li>
+                <li>Algorithms and data structures (graphs): Since the game is based on a railway network, I used graphs to model and manage the connections between cities. This allowed me to implement pathfinding and connectivity algorithms in a network, an essential skill for solving complex problems.
+                </li>
+                <li>Application development with JavaFX: To make the game interactive, I used JavaFX to create a graphical interface that lets players view and interact with the game. This allowed me to develop my skills in user interface design and event handling in a graphical application.
+                </li>
+                <li>Unit testing and code quality: Throughout the project, I wrote unit tests to make sure all the features of the game work correctly. Writing these tests helped me take an approach focused on code quality, avoiding errors and optimizing the behavior of the game.
+                </li>
+            </ul>
+
+            <p>This project was not only a rewarding technical experience, but also a chance to work independently and deepen my software development skills. I particularly enjoyed the complexity of the game, which let me explore different aspects of development while respecting strict design constraints. It was also excellent preparation for more complex projects, especially in state management and graphical interface management. Thanks to this work, I realized that communication with my partner was the key to success, along with trust and a fair division of tasks.</p>
+        </section>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="footer-contenu">
+
+        <div class="footer-bloc">
+            <strong>Pons Manuel</strong>
+            <span>Engineering school student<br>Polytech Montpellier</span>
+        </div>
+
+        <nav aria-label="Footer links" class="footer-bloc">
+            <a href="../biographie.html">Home</a>
+            <a href="../projet.html">Projects</a>
+            <a href="../contact.html">Contact</a>
+        </nav>
+
+        <div class="footer-bloc">
+            <a href="https://github.com/PManuel15" rel="noopener" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/manuel-pons1" rel="noopener" target="_blank">LinkedIn</a>
+            <a href="mailto:manuel.pons@etu.umontpellier.fr">Email</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bas">
+        <p>© 2026 Pons Manuel. All rights reserved.</p>
+        <p>Personal non-commercial website, hosted by GitHub Pages (GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA).</p>
+        <a href="#">Back to top ↑</a>
+    </div>
+</footer>
+</body>
+<script src="../../../js/burger.js"></script>
+</html>
