@@ -1,33 +1,43 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Navigation</title>
+    <title>Portfolio – Pons Manuel</title>
     <link href="src/css/style.css" rel="stylesheet">
 </head>
 <body>
-<main class="flex h-screen flex-col justify-center gap-6 bg-orange-50 p-7 text-center text-orange-900">
-    <div class="rounded-xl bg-orange-100 p-14 shadow-md shadow-orange-900 flex flex-col  gap-4 font-normal m-32 min-w-fit">
-        <div>
-            <h1 class="text-3xl text-orange-900">Bienvenue sur le portfolio de Pons Manuel</h1>
-        </div>
-        <div class="flex flex-wrap justify-center gap-7 text-lg ">
-            <a href="src/html/biographie.html"><h3
-                    class="rounded-md bg-orange-600 px-4 py-1 shadow-md shadow-orange-300 hover:bg-orange-200 hover:text-orange-900">
-                Biographie</h3></a>
-            <a href="src/html/projet.html"><h3
-                    class="rounded-md bg-orange-600 px-4 py-1 shadow-md shadow-orange-300 hover:bg-orange-200 hover:text-orange-900">
-                Projets</h3></a>
-            <a href="./src/recource/Pons-CV.pdf" target="_blank"><h3
-                    class="rounded-md bg-orange-600 px-4 py-1 shadow-md shadow-orange-300 hover:bg-orange-200 hover:text-orange-900">
-                CV</h3></a>
-            <a href="https://www.linkedin.com/in/manuel-pons-1572aa2aa/" target="_blank"><h3
-                    class="rounded-md bg-orange-600 px-4 py-1 shadow-md shadow-orange-300 hover:bg-orange-200 hover:text-orange-900">
-                LinkedIn</h3></a>
-            <a href="https://github.com/PManuel15" target="_blank"><h3
-                    class="rounded-md bg-orange-600 px-4 py-1 shadow-md shadow-orange-300 hover:bg-orange-200 hover:text-orange-900">
-                GitHub </h3></a>
+<main class="accueil">
+    <div class="carte">
+        <h1>Pons Manuel</h1>
+        <p class="accroche">
+            <span lang="fr">Bienvenue sur mon portfolio</span> ·
+            <span lang="en">Welcome to my portfolio</span>
+        </p>
+
+        <section lang="fr">
+            <h2>Français</h2>
+            <div class="contact-boutons">
+                <a class="btn" href="src/html/fr/biographie.html">Biographie</a>
+                <a class="btn" href="src/html/fr/projet.html">Projets</a>
+                <a class="btn" href="src/html/fr/contact.html">Contact</a>
+                <a class="btn" href="src/recource/fr/Pons-CV-fr.pdf" target="_blank" rel="noopener">CV</a>
+            </div>
+        </section>
+
+        <section lang="en">
+            <h2>English</h2>
+            <div class="contact-boutons">
+                <a class="btn" href="src/html/en/biographie.html">Biography</a>
+                <a class="btn" href="src/html/en/projet.html">Projects</a>
+                <a class="btn" href="src/html/en/contact.html">Contact</a>
+                <a class="btn" href="src/recource/en/Pons-CV-en.pdf" target="_blank" rel="noopener">CV</a>
+            </div>
+        </section>
+
+        <div class="contact-boutons reseaux">
+            <a class="btn" href="https://www.linkedin.com/in/manuel-pons1" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn" href="https://github.com/PManuel15" target="_blank" rel="noopener">GitHub</a>
         </div>
     </div>
 </main>

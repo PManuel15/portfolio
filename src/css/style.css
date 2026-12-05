@@ -1,9 +1,42 @@
+/* ===== Base ===== */
 body {
     margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
     background: #ffedd5;
     font-family: system-ui, sans-serif;
 }
 
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    padding: 0 1rem 4rem;
+}
+
+/* ===== Cartes (style commun) ===== */
+.carte,
+.projet-carte {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    text-align: justify;
+    background: #fed7aa;
+    border: 1px solid #ea580c;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px #fb923c;
+}
+
+.carte {
+    max-width: 48rem;
+    gap: 1.25rem;
+    padding: 1.5rem;
+    opacity: 0;
+    animation: fondu 1.8s ease-out 0.6s forwards;
+}
+
+/* ===== Intro ===== */
 .intro {
     min-height: 30vh;
     display: flex;
@@ -20,21 +53,6 @@ body {
     animation: fondu 1.8s ease-out forwards;
 }
 
-.carte {
-    max-width: 48rem;
-    display: flex;
-    flex-direction: column;
-    gap: 1.25rem;
-    padding: 1.5rem;
-    text-align: justify;
-    background: #fed7aa;
-    border: 1px solid #ea580c;
-    border-radius: 0.5rem;
-    box-shadow: 0 4px 6px #fb923c;
-    opacity: 0;
-    animation: fondu 1.8s ease-out 0.6s forwards;
-}
-
 @keyframes fondu {
     from {
         opacity: 0;
@@ -46,24 +64,7 @@ body {
     }
 }
 
-main {
-    display: flex;
-    justify-content: center;
-    padding: 0 1rem 4rem;
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .nom, .carte {
-        animation: none;
-        opacity: 1;
-    }
-}
-
-main.page {
-    padding-top: 2rem;
-}
-
-
+/* ===== Projets ===== */
 .projets {
     display: flex;
     flex-wrap: wrap;
@@ -72,19 +73,11 @@ main.page {
 }
 
 .projet-carte {
-    box-sizing: border-box;
     width: 100%;
     max-width: 28rem;
-    display: flex;
-    flex-direction: column;
     justify-content: space-between;
     gap: 0.5rem;
     padding: 1rem;
-    text-align: justify;
-    background: #fed7aa;
-    border: 1px solid #ea580c;
-    border-radius: 0.5rem;
-    box-shadow: 0 4px 6px #fb923c;
 }
 
 .projet-carte h2 {
@@ -96,28 +89,12 @@ main.page {
     margin: 0;
 }
 
-.btn {
-    display: block;
-    width: fit-content;
-    margin: 1rem auto;
-    padding: 0.4rem 2rem;
-    text-align: center;
-    text-decoration: none;
-    font-weight: 600;
-    color: inherit;
-    background: #f97316;
-    border: 1px solid #7c2d12;
-    border-radius: 0.375rem;
-    box-shadow: 0 1px 3px #ea580c;
-    transition: background 0.2s;
-}
-
-.btn:hover {
-    background: #fdba74;
+/* ===== Détail projet ===== */
+main.page {
+    padding-top: 2rem;
 }
 
 .carte-detail {
-    box-sizing: border-box;
     width: 100%;
     gap: 2.5rem;
 }
@@ -138,16 +115,28 @@ main.page {
     font-size: 1.25rem;
 }
 
-body {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
+/* ===== Boutons ===== */
+.btn {
+    display: block;
+    width: fit-content;
+    margin: 1rem auto;
+    padding: 0.4rem 2rem;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 600;
+    color: inherit;
+    background: #f97316;
+    border: 1px solid #7c2d12;
+    border-radius: 0.375rem;
+    box-shadow: 0 1px 3px #ea580c;
+    transition: background 0.2s;
 }
 
-main {
-    flex: 1;
+.btn:hover {
+    background: #fdba74;
 }
 
+/* ===== Contact ===== */
 .contact-liste {
     list-style: none;
     margin: 0;
@@ -189,6 +178,46 @@ main {
     margin: 0;
 }
 
+/* ===== Accueil ===== */
+main.accueil {
+    align-items: center;
+    padding: 2rem 1rem;
+}
+
+.accueil .carte {
+    width: 100%;
+    max-width: 36rem;
+    padding: 2rem 1.5rem;
+    text-align: center;
+}
+
+.accueil h1 {
+    margin: 0;
+    font-size: clamp(2rem, 6vw, 3rem);
+    color: #c2410c;
+}
+
+.accroche {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.accueil section {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.accueil h2 {
+    margin: 0;
+}
+
+.reseaux {
+    padding-top: 1rem;
+    border-top: 1px solid #ea580c;
+}
+
+/* ===== Footer ===== */
 .footer {
     margin-top: 2rem;
     padding: 2rem 1.5rem 1rem;
@@ -234,4 +263,13 @@ main {
 
 .footer-bas p {
     margin: 0;
+}
+
+/* ===== Accessibilité ===== */
+@media (prefers-reduced-motion: reduce) {
+    .nom,
+    .carte {
+        animation: none;
+        opacity: 1;
+    }
 }
