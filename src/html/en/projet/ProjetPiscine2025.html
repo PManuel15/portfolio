@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Projects</title>
+    <link href="../../../css/style.css" rel="stylesheet"/>
+    <link href="../../../css/burger.css" rel="stylesheet"/>
+</head>
+<body>
+<header>
+    <nav class="navbar">
+        <a class="logo" href="../biographie.html">Portfolio</a>
+
+        <button aria-expanded="false" aria-label="Open menu" class="burger">
+            <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav-links">
+            <li><a href="../biographie.html">Home</a></li>
+            <li><a class="active" href="../projet.html">Projects</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+        </ul>
+
+        <div aria-label="Language" class="lang-switch" role="group">
+            <a href="../../fr/projet/ProjetPiscine2025.html" lang="fr">FR</a>
+            <span aria-hidden="true">/</span>
+            <a aria-current="true" class="active" href="../../en/projet/ProjetPiscine2025.html" lang="en">EN</a>
+        </div>
+    </nav>
+</header>
+
+<main class="page">
+    <section class="carte carte-detail">
+        <section>
+            <h1>Piscine Project 2025 – Specification and Implementation of a Game in Swift</h1>
+            <p>As part of the algorithms module at Polytech Montpellier (DaMS3, 2025-2026), I worked in a pair on a
+                project based on the game <strong>Quarto</strong>. The goal was to put functional specification and
+                the notion of abstract data types at the heart of learning algorithms, by programming in Swift.</p>
+            <a class="btn" href="https://github.com/PManuel15/Projet-Piscine-2025" target="_blank" rel="noopener">View the GitHub repository</a>
+        </section>
+
+        <section>
+            <h2>Organization in mirror groups</h2>
+            <p>Each pair was matched with a mirror group: one group wrote the complete specification of the
+                game, and the other implemented it using only that document. We were therefore assessed both
+                as designers (quality of the specification) and as developers (faithfulness to the
+                specification we received). Any ambiguity had to be reported to the group concerned, and never fixed
+                on our own.</p>
+        </section>
+
+        <section>
+            <h2>The specification</h2>
+            <p>The specification had to be self-sufficient, with no code or pseudo-code. It included:</p>
+            <ul>
+                <li>the definition of the abstract types of the game (board, cards or pieces, players, state of
+                    the game);
+                </li>
+                <li>the invariants of each type, which are always true before and after each operation;</li>
+                <li>the specification of each function, with its preconditions, postconditions and side
+                    effects;
+                </li>
+                <li>a strict separation between business logic and interface;</li>
+                <li>usage scenarios that make it possible to write tests.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>The implementation</h2>
+            <p>I then programmed in Swift the specification written by the mirror group, following it
+                strictly. The code is organized with one file per abstract type, one file for the entry
+                point and one file for the interface functions. The "business" functions do not display anything
+                and do not read any input: the interface calls them, never the other way around. Every function
+                is commented and specified.</p>
+        </section>
+
+        <section>
+            <h2>Project management with GitLab</h2>
+            <ul>
+                <li>Frequent commits, with a prefix showing the type of change (<code>feat</code>,
+                    <code>fix</code>, <code>docs</code>, <code>refactor</code>…).
+                </li>
+                <li>One branch per feature, merged through a merge request after review by my
+                    teammate.
+                </li>
+                <li>Task tracking with issues and a Kanban board, and a README to document the
+                    project.
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Skills developed</h2>
+            <ul>
+                <li>Technical: algorithms on data structures, programming in Swift,
+                    design of abstract types.
+                </li>
+                <li>Methodological: writing specifications (invariants, preconditions, postconditions),
+                    test-driven design.
+                </li>
+                <li>Collaboration: working in a pair, communicating with a third-party group, Git and code
+                    reviews.
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Conclusion</h2>
+            <p>This project taught me to analyze a problem independently of any implementation, and to
+                understand what is needed so that another developer can write code without asking any questions. It
+                also taught me to read a specification written by someone else and to follow it.</p>
+            <h2>Preview:</h2>
+            <img src="../../../recource/image/projet_piscine_2025.png" alt="Screenshot of the Piscine 2025 project"/>
+        </section>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="footer-contenu">
+
+        <div class="footer-bloc">
+            <strong>Pons Manuel</strong>
+            <span>Engineering school student<br>Polytech Montpellier</span>
+        </div>
+
+        <nav aria-label="Footer links" class="footer-bloc">
+            <a href="../biographie.html">Home</a>
+            <a href="../projet.html">Projects</a>
+            <a href="../contact.html">Contact</a>
+        </nav>
+
+        <div class="footer-bloc">
+            <a href="https://github.com/PManuel15" rel="noopener" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/manuel-pons1" rel="noopener" target="_blank">LinkedIn</a>
+            <a href="mailto:manuel.pons@etu.umontpellier.fr">Email</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bas">
+        <p>© 2026 Pons Manuel. All rights reserved.</p>
+        <p>Personal, non-commercial website, hosted by GitHub Pages (GitHub Inc., 88 Colin P. Kelly Jr. Street, San
+            Francisco, CA 94107, USA).</p>
+        <a href="#">Back to top ↑</a>
+    </div>
+</footer>
+</body>
+<script src="../../../js/burger.js"></script>
+</html>

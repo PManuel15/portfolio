@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8"/>
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Projets</title>
+    <link href="../../../css/style.css" rel="stylesheet"/>
+    <link href="../../../css/burger.css" rel="stylesheet"/>
+</head>
+<body>
+<header>
+    <nav class="navbar">
+        <a class="logo" href="../biographie.html">Portfolio</a>
+
+        <button aria-expanded="false" aria-label="Ouvrir le menu" class="burger">
+            <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav-links">
+            <li><a href="../biographie.html">Accueil</a></li>
+            <li><a class="active" href="../projet.html">Projets</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+        </ul>
+
+        <div aria-label="Langue" class="lang-switch" role="group">
+            <a aria-current="true" class="active" href="../../fr/projet/ProjetPiscine2025.html" lang="fr">FR</a>
+            <span aria-hidden="true">/</span>
+            <a href="../../en/projet/ProjetPiscine2025.html" lang="en">EN</a>
+        </div>
+    </nav>
+</header>
+
+<main class="page">
+    <section class="carte carte-detail">
+        <section>
+            <h1>Projet Piscine 2025 – Spécification et implémentation d’un jeu en Swift</h1>
+            <p>Dans le cadre du module d’algorithmique de Polytech Montpellier (DaMS3, 2025-2026), j’ai réalisé en
+                binôme un projet autour du jeu <strong>Quarto</strong>. L’objectif était de placer la
+                spécification fonctionnelle et la notion de type abstrait au cœur de l’apprentissage de
+                l’algorithmique, en programmant en Swift.</p>
+            <a class="btn" href="https://github.com/PManuel15/Projet-Piscine-2025" target="_blank" rel="noopener">Voir le dépôt GitHub</a>
+        </section>
+
+        <section>
+            <h2>Une organisation en groupes miroirs</h2>
+            <p>Chaque binôme était associé à un groupe miroir : un groupe écrivait la spécification complète du
+                jeu, et l’autre l’implémentait à partir de ce seul document. Nous étions donc évalués à la fois
+                comme concepteurs (qualité de la spécification) et comme développeurs (fidélité à la
+                spécification reçue). Toute ambiguïté devait être signalée au groupe concerné, jamais corrigée
+                unilatéralement.</p>
+        </section>
+
+        <section>
+            <h2>La spécification</h2>
+            <p>La spécification devait être auto-suffisante, sans code ni pseudo-code. Elle comprenait :</p>
+            <ul>
+                <li>la définition des types abstraits du jeu (plateau, cartes ou pièces, joueurs, état de la
+                    partie) ;
+                </li>
+                <li>les invariants de chaque type, toujours vrais avant et après chaque opération ;</li>
+                <li>la spécification de chaque fonction, avec ses préconditions, ses postconditions et ses effets
+                    de bord ;
+                </li>
+                <li>une séparation stricte entre la logique métier et l’interface ;</li>
+                <li>des scénarios d’utilisation permettant d’écrire des tests.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>L’implémentation</h2>
+            <p>J’ai ensuite programmé en Swift la spécification écrite par le groupe miroir, en la respectant
+                strictement. Le code est organisé avec un fichier par type abstrait, un fichier pour le point
+                d’entrée et un fichier pour les fonctions d’interface. Les fonctions « métier » n’affichent rien
+                et ne lisent aucune saisie : c’est l’interface qui les appelle, jamais l’inverse. Chaque fonction
+                est commentée et spécifiée.</p>
+        </section>
+
+        <section>
+            <h2>Gestion de projet avec GitLab</h2>
+            <ul>
+                <li>Commits fréquents, avec un préfixe indiquant la nature du changement (<code>feat</code>,
+                    <code>fix</code>, <code>docs</code>, <code>refactor</code>…).
+                </li>
+                <li>Une branche par fonctionnalité, fusionnée par merge request après relecture par mon
+                    coéquipier.
+                </li>
+                <li>Suivi des tâches avec les issues et un tableau Kanban, et un README pour documenter le
+                    projet.
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Compétences développées</h2>
+            <ul>
+                <li>Techniques : algorithmique sur des structures de données, programmation en Swift,
+                    conception de types abstraits.
+                </li>
+                <li>Méthodologiques : rédaction de spécifications (invariants, préconditions, postconditions),
+                    conception pilotée par les tests.
+                </li>
+                <li>Collaboration : travail en binôme, communication avec un groupe tiers, Git et revues de
+                    code.
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Conclusion</h2>
+            <p>Ce projet m’a appris à analyser un problème indépendamment de toute implémentation, et à
+                comprendre ce qu’il faut pour qu’un autre développeur puisse coder sans poser de question. Il m’a
+                aussi appris à lire une spécification écrite par quelqu’un d’autre et à la respecter.</p>
+            <h2>Aperçu :</h2>
+            <img src="../../../recource/image/projet_piscine_2025.png" alt="Capture du projet Piscine 2025"/>
+        </section>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="footer-contenu">
+
+        <div class="footer-bloc">
+            <strong>Pons Manuel</strong>
+            <span>Étudiant en École d'Ingénieur<br>Polytech Montpellier</span>
+        </div>
+
+        <nav aria-label="Liens du pied de page" class="footer-bloc">
+            <a href="../biographie.html">Accueil</a>
+            <a href="../projet.html">Projets</a>
+            <a href="../contact.html">Contact</a>
+        </nav>
+
+        <div class="footer-bloc">
+            <a href="https://github.com/PManuel15" rel="noopener" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/manuel-pons1" rel="noopener" target="_blank">LinkedIn</a>
+            <a href="mailto:manuel.pons@etu.umontpellier.fr">Email</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bas">
+        <p>© 2026 Pons Manuel. Tous droits réservés.</p>
+        <p>Site personnel à but non commercial, hébergé par GitHub Pages (GitHub Inc., 88 Colin P. Kelly Jr. Street, San
+            Francisco, CA 94107, USA).</p>
+        <a href="#">Retour en haut ↑</a>
+    </div>
+</footer>
+</body>
+<script src="../../../js/burger.js"></script>
+</html>

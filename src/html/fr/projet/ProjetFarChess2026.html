@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8"/>
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Projets</title>
+    <link href="../../../css/style.css" rel="stylesheet"/>
+    <link href="../../../css/burger.css" rel="stylesheet"/>
+</head>
+<body>
+<header>
+    <nav class="navbar">
+        <a class="logo" href="../biographie.html">Portfolio</a>
+
+        <button aria-expanded="false" aria-label="Ouvrir le menu" class="burger">
+            <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav-links">
+            <li><a href="../biographie.html">Accueil</a></li>
+            <li><a class="active" href="../projet.html">Projets</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+        </ul>
+
+        <div aria-label="Langue" class="lang-switch" role="group">
+            <a aria-current="true" class="active" href="../../fr/projet/ProjetFarChess2026.html" lang="fr">FR</a>
+            <span aria-hidden="true">/</span>
+            <a href="../../en/projet/ProjetFarChess2026.html" lang="en">EN</a>
+        </div>
+    </nav>
+</header>
+
+<main class="page">
+    <section class="carte carte-detail">
+        <section>
+            <h1>World Polytech Chess Tournament – Plateforme d’échecs en ligne</h1>
+            <p>Dans le cadre du module FAR (Fondements des Applications Réseaux) de Polytech Montpellier, j’ai
+                développé en équipe de trois une plateforme de compétitions d’échecs en ligne en langage C. Les
+                joueurs peuvent s’authentifier, créer ou rejoindre un salon, s’affronter en temps réel, observer
+                des parties en cours et discuter pendant les matchs.</p>
+            <a class="btn" href="https://github.com/PManuel15/Projet-Far-Chess-2026" target="_blank" rel="noopener">Voir le dépôt GitHub</a>
+        </section>
+
+        <section>
+            <h2>Objectifs du projet</h2>
+            <p>Le sujet demandait de concevoir une application client/serveur capable de gérer
+                l’authentification, les salons de jeu, l’observation en direct, le chat, l’historique des parties
+                et les statistiques. Les contraintes principales étaient d’exploiter le calcul parallèle, d’utiliser
+                des mécanismes d’IPC et de justifier le choix des protocoles TCP et UDP.</p>
+        </section>
+
+        <section>
+            <h2>Architecture client/serveur</h2>
+            <p>Le projet produit deux exécutables : un client graphique développé avec Raylib et un serveur de jeu.
+                Le choix du protocole dépend du besoin :</p>
+            <ul>
+                <li><strong>TCP</strong> pour les échanges qui ne doivent pas être perdus : authentification,
+                    création ou connexion à un salon, envoi des coups et abandon.
+                </li>
+                <li><strong>UDP</strong> pour les échanges plus légers : liste des salons, observation d’une
+                    partie, chat entre joueurs et spectateurs, historique.
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Parallélisme et communication entre modules</h2>
+            <p>Chaque salon de jeu tourne dans son propre thread, pour que la logique d’une partie ne bloque ni
+                le serveur ni les autres parties. Les coups et les messages passent par des files de messages
+                IPC (System V), gérées par un module qui fait le lien entre le réseau et le reste de
+                l’application.</p>
+        </section>
+
+        <section>
+            <h2>Fonctionnalités</h2>
+            <ul>
+                <li>Inscription et connexion avec pseudo et mot de passe.</li>
+                <li>Salons de jeu : créer un salon ou en rejoindre un.</li>
+                <li>Règles complètes des échecs : roque, prise en passant, promotion, échec et mat, pat.</li>
+                <li>Observation des parties en direct, avec un chat partagé entre joueurs et spectateurs.</li>
+                <li>Abandon, sauvegarde de l’historique des parties et statistiques par joueur.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Technologies utilisées</h2>
+            <ul>
+                <li>Langage C (C11), bibliothèque Raylib pour l’interface graphique.</li>
+                <li>Sockets TCP et UDP, threads POSIX, files de messages System V.</li>
+                <li>Makefile pour compiler le client et le serveur, Git et GitHub pour le travail en équipe.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Ma contribution</h2>
+            <p>J’ai développé la couche qui relie l’interface graphique au serveur, c’est-à-dire le « back » du
+                client. Elle fait le lien entre ce que le joueur fait dans l’interface Raylib (se connecter,
+                rejoindre un salon, jouer un coup, envoyer un message) et les échanges TCP et UDP avec le serveur, puis
+                renvoie les réponses du serveur à l’interface. Mon travail consistait à faire communiquer ces deux
+                parties sans bloquer l’affichage.</p>
+        </section>
+
+        <section>
+            <h2>Compétences développées</h2>
+            <ul>
+                <li>Programmation réseau : sockets TCP et UDP, protocole de communication client/serveur.</li>
+                <li>Programmation concurrente : threads, files de messages et communication entre modules.</li>
+                <li>Conception d’une architecture modulaire en langage C, avec une séparation entre interface et
+                    communication réseau.
+                </li>
+                <li>Travail en équipe de trois avec Git.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Conclusion</h2>
+            <p>Ce projet m’a permis de comprendre comment une application en réseau est construite de bout en bout,
+                et en particulier comment faire dialoguer proprement une interface graphique et un serveur. Il m’a
+                aussi appris à choisir entre TCP et UDP selon les besoins de chaque échange.</p>
+            <h2>Aperçu :</h2>
+            <img src="../../../recource/image/projet_far_chess_2026.png" alt="Capture de la plateforme World Polytech Chess Tournament"/>
+        </section>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="footer-contenu">
+
+        <div class="footer-bloc">
+            <strong>Pons Manuel</strong>
+            <span>Étudiant en École d'Ingénieur<br>Polytech Montpellier</span>
+        </div>
+
+        <nav aria-label="Liens du pied de page" class="footer-bloc">
+            <a href="../biographie.html">Accueil</a>
+            <a href="../projet.html">Projets</a>
+            <a href="../contact.html">Contact</a>
+        </nav>
+
+        <div class="footer-bloc">
+            <a href="https://github.com/PManuel15" rel="noopener" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/manuel-pons1" rel="noopener" target="_blank">LinkedIn</a>
+            <a href="mailto:manuel.pons@etu.umontpellier.fr">Email</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bas">
+        <p>© 2026 Pons Manuel. Tous droits réservés.</p>
+        <p>Site personnel à but non commercial, hébergé par GitHub Pages (GitHub Inc., 88 Colin P. Kelly Jr. Street, San
+            Francisco, CA 94107, USA).</p>
+        <a href="#">Retour en haut ↑</a>
+    </div>
+</footer>
+</body>
+<script src="../../../js/burger.js"></script>
+</html>

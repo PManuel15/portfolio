@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8"/>
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Projets</title>
+    <link href="../../../css/style.css" rel="stylesheet"/>
+    <link href="../../../css/burger.css" rel="stylesheet"/>
+</head>
+<body>
+<header>
+    <nav class="navbar">
+        <a class="logo" href="../biographie.html">Portfolio</a>
+
+        <button aria-expanded="false" aria-label="Ouvrir le menu" class="burger">
+            <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav-links">
+            <li><a href="../biographie.html">Accueil</a></li>
+            <li><a class="active" href="../projet.html">Projets</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+        </ul>
+
+        <div aria-label="Langue" class="lang-switch" role="group">
+            <a aria-current="true" class="active" href="../../fr/projet/NuitInfo2025.html" lang="fr">FR</a>
+            <span aria-hidden="true">/</span>
+            <a href="../../en/projet/NuitInfo2025.html" lang="en">EN</a>
+        </div>
+    </nav>
+</header>
+
+<main class="page">
+    <section class="carte carte-detail">
+        <section>
+            <h1>Nuit de l’Info 2025</h1>
+            <p>J’ai participé à la Nuit de l’Info 2025, un événement de développement web collaboratif, au sein
+                d’une équipe de sept personnes. Le projet est une application web composée d’un front-end et d’un
+                back-end, développée en équipe selon un workflow Git strict. De mon côté, j’ai réalisé la page
+                d’accueil de l’application.</p>
+            <a class="btn" href="https://github.com/a-fleury-dev/ndi-2025" target="_blank" rel="noopener">Voir le dépôt GitHub</a>
+        </section>
+
+        <section>
+            <h2>Équipe et organisation</h2>
+            <p>À sept sur le même code, il fallait des règles communes pour éviter les conflits. Nous avons mis en
+                place un workflow Git :</p>
+            <ul>
+                <li>Chaque travail se fait dans une branche créée depuis <code>main</code>, avec un préfixe
+                    explicite (<code>feat</code>, <code>fix</code>, <code>refactor</code>, <code>docs</code>,
+                    <code>chore</code>).
+                </li>
+                <li>Les messages de commit suivent la convention Conventional Commits.</li>
+                <li>Aucun push direct sur <code>main</code> : tout passe par une pull request, relue et approuvée
+                    avant la fusion.
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Technologies du projet</h2>
+            <ul>
+                <li>Front-end : React 19, React Router 7, TypeScript, TailwindCSS et Vite.</li>
+                <li>Back-end : Java 17, Spring Boot, Maven, avec Keycloak pour l’authentification et PostgreSQL
+                    pour les données.
+                </li>
+                <li>Docker Compose pour lancer les services du back-end.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Ma contribution</h2>
+            <p>J’ai conçu et développé la page d’accueil de l’application, côté front-end. Cette page est la
+                porte d’entrée du projet : elle devait être claire et cohérente avec le reste de l’interface
+                réalisée par les autres membres de l’équipe.</p>
+        </section>
+
+        <section>
+            <h2>Compétences développées</h2>
+            <ul>
+                <li>Travail collaboratif avec Git : branches, Conventional Commits, pull requests et revues de
+                    code.
+                </li>
+                <li>Développement front-end d’une page dans une application React.</li>
+                <li>Communication et répartition des tâches dans une équipe de sept personnes.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Conclusion</h2>
+            <p>Cette expérience m’a permis de contribuer à un projet collectif en respectant des règles de travail
+                communes, et de voir comment une application complète se construit à plusieurs, du front-end à
+                l’authentification.</p>
+        </section>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="footer-contenu">
+
+        <div class="footer-bloc">
+            <strong>Pons Manuel</strong>
+            <span>Étudiant en École d'Ingénieur<br>Polytech Montpellier</span>
+        </div>
+
+        <nav aria-label="Liens du pied de page" class="footer-bloc">
+            <a href="../biographie.html">Accueil</a>
+            <a href="../projet.html">Projets</a>
+            <a href="../contact.html">Contact</a>
+        </nav>
+
+        <div class="footer-bloc">
+            <a href="https://github.com/PManuel15" rel="noopener" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/manuel-pons1" rel="noopener" target="_blank">LinkedIn</a>
+            <a href="mailto:manuel.pons@etu.umontpellier.fr">Email</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bas">
+        <p>© 2026 Pons Manuel. Tous droits réservés.</p>
+        <p>Site personnel à but non commercial, hébergé par GitHub Pages (GitHub Inc., 88 Colin P. Kelly Jr. Street, San
+            Francisco, CA 94107, USA).</p>
+        <a href="#">Retour en haut ↑</a>
+    </div>
+</footer>
+</body>
+<script src="../../../js/burger.js"></script>
+</html>
